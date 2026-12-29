@@ -2,6 +2,7 @@
 name = "csv-to-usv"
 version = "1.5.4"
 edition = "2021"
+rust-version = "1.99"
 authors = ["Joel Parker Henderson <joel@joelparkerhenderson.com>"]
 description = "CVS to USV: Convert Comma Separated Values (CSV) to Unicode Separated Values (USV) for data markup, including for spreadsheets, databases, text files, and more."
 readme = "README.md"
